@@ -1,0 +1,34 @@
+# Secrets — NEVER commit
+.env
+
+# One-time manual fix scripts — not part of the application
+fix_passwords.sql
+
+# API reference doc — for internal/UI use only, not part of the repo
+API_REFERENCE.md
+
+# Maven build output
+target/
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Spring Boot packaging
+*.jar
+*.war
+*.ear
+.claude
+.idea
+.mvn
